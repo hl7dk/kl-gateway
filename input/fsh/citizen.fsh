@@ -35,7 +35,7 @@ Description: "Administrative information about a citizen receiving care or care 
 * identifier ^short = "[DK] borgerCprNummer"
 * deceasedBoolean ^short = "[DK] borgerErDød"
 * managingOrganization ^short = "[DK] borgerJournalførendeOrganisation"
-* active ^short = "[DK] harAktivJournal"
+* active ^short = "[DK] borgerHarAktivJournal"
 
 Instance: TestPerson
 InstanceOf: KLGatewayCareCitizen

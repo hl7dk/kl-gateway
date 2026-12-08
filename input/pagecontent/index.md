@@ -19,13 +19,14 @@ The GeneralEncounter can be used to report a planned follow up date for Conditio
 The content of the DeliveryReport is described in more detail in the following:
 
 #### Citizen
-Information about the citizen that is the subject of the report. The main information about the citizen is the civil registration number (CPR-nr) and identification of the municipality holding and reporting the data. Information about deceased status is includes as well. 
+Information about the citizen that is the subject of the report. The mandatory information about the citizen is the civil registration number (CPR-nr), identification of the municipality or department holding and reporting the data, and the citizen's deceased status. Information about whether the citizen's journal is active may also be included for error reporting purposes.
 
 ##### Validation
 - Only one citizen resource is present in the report
-- The civil registration number is a syntactically valid CPR-nr.
-- The managing organization is a syntactically valid SOR code (only code length is currently validated in the profile, but the authorization validates the actual SOR code)
-- The citizen is not dead (throws warning)
+- The civil registration number is mandatory and is a syntactically valid CPR-nr.
+- The managing organization is mandatory and is a syntactically valid SOR code (only code length is currently validated in the profile, but the authorization validates the actual SOR code)
+- Deceased status is mandatory, and the citizen is not dead (if the patient is dead the validation rutine throws a warning)
+- If the citizen is deceased, all planned interventions in the report must have an end date
 
 #### Condition
 Information about the conditions (FSIII tilstande) of the citizen as assessed by the care practitioners. A condition represents an assessement of either a home care or a nursing condition and it must contain the level 2 condition code as defined by FSIII, the time that it was recorded, and a reference to an encounter with the follow-up date of the condition if it is known. Home care conditions must also contain the severity of the condition represented as the functioning level as defined by FSIII.
