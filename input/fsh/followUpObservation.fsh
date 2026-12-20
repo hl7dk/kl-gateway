@@ -57,7 +57,7 @@ Description: "Follow-up observation documenting that focus on ability to wash hi
 * status = #final
 * code = $SnomedCT#712744002
 * subject = Reference(TestPerson)
-* focus = Reference(VaskeSigLetteBegraensninger)
+* focus = Reference(PersonligPlejeLetteBegraensninger)
 * effectiveDateTime = 2020-08-14
 * valueCodeableConcept = $FSIII#9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213
 
@@ -67,7 +67,7 @@ Description: "Follow-up observation documenting that focus on personal care shou
 * status = #final
 * code = $SnomedCT#712744002
 * subject = Reference(TestPerson)
-* focus = Reference(ProblemerMedPersonligPleje)
+* focus = Reference(ProblemerMedDagligeAktiviteter)
 * effectiveDateTime = 2020-08-14
 * valueCodeableConcept = $FSIII#9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213
 

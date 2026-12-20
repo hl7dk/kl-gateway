@@ -15,8 +15,7 @@ Description: "Danish municipality home care condition codes (funktionsevnetilsta
 * include codes from system $FSIII where concept descendent-of #43c2b7f0-5e55-4627-8fcf-bdaf5a9d84ac //Egenomsorg - J1 
 * include codes from system $FSIII where concept descendent-of #1c850a09-aa49-4fae-9354-f932f13e030b //Praktiske opgaver - J2 
 * include codes from system $FSIII where concept descendent-of #462f9352-0129-4d8e-8c75-a6dfed78ddcf //Mobilitet - J3
-* include codes from system $FSIII where concept descendent-of #4571f168-a92a-4caf-8dc8-35f45c2a1cb4 //Mentale funktioner - J4 
-* include codes from system $FSIII where concept descendent-of #86b53158-6d05-412e-ad55-2e1fa26359b3 //Samfundsliv - J5 - udgående
+* include codes from system $FSIII where concept descendent-of #4571f168-a92a-4caf-8dc8-35f45c2a1cb4 //Mentale funktioner - J4
 
 ValueSet: ConditionCodesNursing
 Title: "TilstandeKoderSygepleje"

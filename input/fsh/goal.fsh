@@ -68,5 +68,5 @@ Description: "A goal for the test person on the ability to wash himself"
 * subject = Reference(TestPerson)
 * startDate = 2020-08-14
 * target.measure = $KLCommonCodes#66959f77-6e2a-4574-8423-3ff097f8b9fa
-* target.detailCodeableConcept = $FSIII#B2
-* addresses = Reference(VaskeSigLetteBegraensninger)
+* target.detailCodeableConcept = $FSIII#fcc16cb1-41f0-4832-b834-110fba0aaabe
+* addresses = Reference(PersonligPlejeLetteBegraensninger)

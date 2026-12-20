@@ -67,22 +67,22 @@ Expression: "(severity.exists() and code.coding.memberOf('http://fhir.kl.dk/gate
           or (severity.empty() and code.coding.memberOf('http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing'))"
 
 
-Instance: VaskeSigLetteBegraensninger
+Instance: PersonligPlejeLetteBegraensninger
 InstanceOf: KLGatewayCareCondition
 Description: "Assessed ability for the test person to wash himself"
 * clinicalStatus = $ConditionClinical#active
 * category = $ConditionCategory#problem-list-item
 * severity = $FSIII#fcc16cb1-41f0-4832-b834-110fba0aaabe "1"
 * verificationStatus.coding = $VerificationStatus#confirmed
-* code = $FSIII#4d46bd94-9518-431c-82e8-ebb91bca307a "Vaske sig"
+* code = $FSIII#feb38b55-c2d7-4d57-99c2-93622eaa0025 "Personlig pleje"
 * subject = Reference(TestPerson)
 * recordedDate = 2020-08-14
 
-Instance: ProblemerMedPersonligPleje
+Instance: ProblemerMedDagligeAktiviteter
 InstanceOf: KLGatewayCareCondition
 Description: "Assessed ability for the test person to perform personal care"
 * clinicalStatus = $ConditionClinical#active
 * category = $ConditionCategory#problem-list-item
-* code = $FSIII#b4e4bb41-7734-4c84-967f-fa1916662972 "Problemer med personlig pleje"
+* code = $FSIII#651a82a3-ff4b-44c1-89dd-574363b33e02 "Problemer med daglige aktiviteter"
 * subject = Reference(TestPerson)
-* recordedDate = 2020-08-14
+* recordedDate = 2020-08-14

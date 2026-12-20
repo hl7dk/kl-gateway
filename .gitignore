@@ -9,3 +9,10 @@ Thumbs.db
 .aiexclude
 .agents
 /input/fsiii_codes.json
+_build.bat
+_gencontinuous.bat
+_gencontinuous.sh
+_genonce.bat
+_genonce.sh
+_updatePublisher.bat
+_updatePublisher.sh

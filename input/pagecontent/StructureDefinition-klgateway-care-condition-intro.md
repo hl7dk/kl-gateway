@@ -12,7 +12,7 @@ Condition.clinicalStatus should be populated with the value "active" if the citi
 Conditions are related to a professional context (through its code). These are the different contexts in which codelists of conditions are formulated:
 
 * Home nursing SUL §138 (FSIII)
-* Home care SEL §83, §83a, §84, §86 (FSIII)
+* Home care SEL §83, 83a, 84, 86 (FSIII)
 
 Condition.category is, in this implementation, used as a way to determine whether the condition is in focus in a professional context. In focus means that this condition is solely or partially the reason why interventions are performed in the professional context. If a condition is "in focus" Condition.category is populated with the value "problem-list-item". An empty Condition.category means that the focus have not been considered (if it is the first version of a condition). If the latter is the case, it might be difficult to determine whether a condition have been ended.
 

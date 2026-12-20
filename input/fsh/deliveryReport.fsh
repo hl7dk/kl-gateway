@@ -45,12 +45,12 @@ Description: "Example of a delivery report for the test person"
 * timestamp = 2020-08-14T00:00:00Z
 * entry[+].fullUrl = "https://test.fhir.dk/Patient/TestPerson"
 * entry[=].resource = TestPerson
-* entry[+].fullUrl = "https://test.fhir.dk/Condition/VaskeSigLetteBegraensninger"
-* entry[=].resource = VaskeSigLetteBegraensninger 
+* entry[+].fullUrl = "https://test.fhir.dk/Condition/PersonligPlejeLetteBegraensninger"
+* entry[=].resource = PersonligPlejeLetteBegraensninger 
 * entry[+].fullUrl = "https://test.fhir.dk/Goal/ForventetIngenBegraensninger"
 * entry[=].resource = ForventetIngenBegraensninger
-* entry[+].fullUrl = "https://test.fhir.dk/Condition/ProblemerMedPersonligPleje"
-* entry[=].resource = ProblemerMedPersonligPleje
+* entry[+].fullUrl = "https://test.fhir.dk/Condition/ProblemerMedDagligeAktiviteter"
+* entry[=].resource = ProblemerMedDagligeAktiviteter
 * entry[+].fullUrl = "https://test.fhir.dk/CarePlan/PersonligHygiejne"
 * entry[=].resource = PersonligHygiejne
 * entry[+].fullUrl = "https://test.fhir.dk/CarePlan/Dialyse"
