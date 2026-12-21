@@ -64,6 +64,8 @@ Information about the planned interventions (FSIII indsatser) that the municipal
 
 A citizen may have several level 3 interventions for the same level 2 intervention. Level 3 interventions are optional to report. If reported, they contain both the level 2 code and the locally defined level 3 code. Interventions are allowed to be overlapping to support this.
 
+Information about how the intervention is delivered (e.g., individually, in a group, using a robot, or via digital solutions) may also be included.
+
 All changes to the planned interventions since the last reporting must be contained in a new report, including conditions referenced by the reported interventions.
 
 Free text information about planned interventions is not part of this reporting.

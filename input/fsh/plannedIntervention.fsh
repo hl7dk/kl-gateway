@@ -68,16 +68,13 @@ Description: "Planned interventions for nursing and home care in Danish Municipa
 * activity.detail.extension[deliveryType].valueCodeableConcept.coding from DeliveryTypes (required)
 
 //Danish descriptions
-* activity.detail.code.coding ^short = "[DK] indsatsskode"
-* activity.detail.description ^short = "[DK] handlingsanvisning"
+* activity.detail.code.coding ^short = "[DK] indsatskode"
 * period.start ^short = "[DK] indsatsbevillingstid"
 * period.end ^short = "[DK] indsatsafslutningstid"
 * status ^short = "[DK] indsatsstatus"
 * intent ^short = "[DK] indsatshensigt"
 * subject ^short = "[DK] indsatssubjekt"
-
 * activity.detail.reasonReference ^short = "[DK] indsatsbegrundelse"
-* activity.outcomeReference ^short = "[DK] indsatsgennemførtAktivitet"
 * activity.detail.status ^short = "[DK] indsatsAktivitetsstatus"
 * activity.detail.extension[deliveryType] ^short = "[DK] indsatsLeveringstype"
 
