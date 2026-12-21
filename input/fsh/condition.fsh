@@ -51,13 +51,11 @@ Description: "Detailed information about conditions."
 
 //Danish descriptions
 * code.coding ^short = "[DK] tilstandskode"
-* code.coding ^short = "[DK] FSIII tilstandskode"
-* severity.coding ^short = "[DK] tilstandssværhedsgrad" 
+* severity.coding ^short = "[DK] tilstandssværhedsgrad"
 * clinicalStatus ^short = "[DK] tilstandsstatus"
 * verificationStatus ^short = "[DK] tilstandsstatus"
-* recordedDate ^short = "[DK] tilstandsoprettelsestid" 
- 
-* subject ^short = "[DK] tilstandssubjekt" 
+* recordedDate ^short = "[DK] tilstandsoprettelsestid"
+* subject ^short = "[DK] tilstandssubjekt"
 * category.coding ^short = "[DK] tilstandsfokus"
 
 Invariant: klgateway-severity-mandatory-in-home-care-not-allowed-in-nursing

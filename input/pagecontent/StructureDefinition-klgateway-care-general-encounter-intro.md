@@ -15,7 +15,7 @@ Encounter.class is mandatory in FHIR. In Danish municipalities the values are us
 
 The time of the encounter is documented in Encounter.period.start and Encounter.periode.end, and Encounter.period.start is mandatory. Only planned time is mandatory to report. There is no expectation that the staff update the time if they finish a little earlier or a little later. Time of day is also not mandatory. Encounter.periode.end and time of day is encouraged when reporting on finished Encounters.
 
-Encounters can be related to the PlannedIntervention on which they are a delivery. Use Encounter.extension[basedOnCarePlan]. Encounters can also be related to the condition or conditions which are the reason for having the encounter. This is used for documenting the condition follow-up encounter. Use Encounter.reasonReference
+Encounters can be related to the PlannedIntervention on which they are a delivery. Use Encounter.extension[basedOnIntervention]. Encounters can also be related to the condition or conditions which are the reason for having the encounter. This is used for documenting the condition follow-up encounter. Use Encounter.reasonReference
 
 ### Conversions between Danish information model and FHIR-profile
 
@@ -30,5 +30,5 @@ Nedenstående tabel oversætter mellem de attributter der er defineret i den fæ
 |borgerkontaktstart|Kontaktens start, eller planlagte start|Encounter.period.start|
 |borgerkontaktslut|Kontaktens sluttidspunkt, eller planlagte sluttidspunkt|Encounter.period.end|
 |borgerkontaktsubjekt|Den borger kontakten vedrører|Encounter.subject|
-|borgerkontaktBaseretPå|Den eller de indsatser, der er grunden til at denne kontakt udføres|Encounter.extension:basedOnCarePlan|
+|borgerkontaktBaseretPå|Den eller de indsatser, der er grunden til at denne kontakt udføres|Encounter.extension:basedOnIntervention|
 |borgerkontaktTilstand|Den eller de tilstande, der er grunden til at denne kontakt udføres|Encounter.reasonReference|

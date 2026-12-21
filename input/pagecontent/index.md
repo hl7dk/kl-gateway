@@ -29,7 +29,7 @@ Information about the citizen who is the subject of the report. The mandatory in
 - If the citizen is deceased, all planned interventions in the report must have an end date
 
 ## Condition
-Information about the conditions (FSIII tilstande) of the citizen as assessed by the care practitioners. A condition represents an assessment of either a home care or a nursing condition, and it must contain the level 2 condition code as defined by FSIII, the time that it was recorded, and a reference to an encounter with the follow-up date of the condition if it is known. Home care conditions must also contain the severity of the condition represented as the functioning level as defined by FSIII.
+Information about the conditions (FSIII tilstande) of the citizen as assessed by the care practitioners. A condition represents an assessment of either a home care or a nursing condition, and it must contain the level 2 condition code as defined by FSIII and the time that it was recorded. Home care conditions must also contain the severity of the condition represented as the functioning level as defined by FSIII. A planned follow-up date for the condition is reported via a general encounter referencing the condition.
 
 All information about conditions that has changed since the last reporting must be contained in a new report. Changes in the assessment may include conditions that are new, conditions updated by a new assessment, or conditions that are no longer relevant. A condition that has changed since it was previously reported shall have the same FSIII code.
 
@@ -40,6 +40,7 @@ Note: A potential problem is not a condition and should not be reported.
 ### Validation
 - A Condition is either a home care or a nursing condition
 - Conditions refer to the citizen included in the report
+- Conditions have a recording date
 - Home care conditions have a valid home care condition code according to FSIII (Funktionsevnetilstand)
 - Home care conditions have a valid severity code according to FSIII (Funktionsniveau)
 - Nursing conditions have a valid nursing condition code according to FSIII (Helbredstilstand)
@@ -80,13 +81,13 @@ A completed intervention may be documented as a level 3 intervention. Level 3 in
 
 All changes to the completed but not planned interventions since the last reporting must be contained in a new report.
 
-Free text information about care plans is not part of this reporting.
+Free text information about completed interventions is not part of this reporting.
 
 ### Validation
 - Completed interventions refer to the citizen included in the report
 - Completed interventions have a start date
 - Completed interventions have a valid home care or nursing intervention code according to FSIII (servicelov/sundhedslov/ældrelov indsats)
-- Planned interventions refer to zero or more health care or nursing conditions included in the report as reasons
+- Completed interventions refer to zero or more home care or nursing conditions included in the report as reasons
 
 ## General Encounters
 General encounters are used to report a planned follow-up date for conditions, which is mandatory. They are also used to report delivered interventions. The encounter references the relevant conditions and interventions.
