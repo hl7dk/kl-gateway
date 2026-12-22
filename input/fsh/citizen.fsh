@@ -41,7 +41,7 @@ Instance: TestPerson
 InstanceOf: KLGatewayCareCitizen
 Description: "Test person used in the examples of the implementation guide."
 * identifier.use = #official
-* identifier.value = "0101010101"
+* identifier.value = "2509479989"
 * identifier.system = "urn:oid:1.2.208.176.1.2"
 * managingOrganization.identifier.use = #official
 * managingOrganization.identifier.value =  "123456789012345"
@@ -52,7 +52,7 @@ Instance: TestPersonError
 InstanceOf: KLGatewayCareCitizen
 Description: "Test person used in the examples of the implementation guide."
 * identifier.use = #official
-* identifier.value = "0101010101"
+* identifier.value = "2509479989"
 * identifier.system = "urn:oid:1.2.208.176.1.2"
 * managingOrganization.identifier.use = #official
 * managingOrganization.identifier.value =  "123456789012345"

@@ -1,11 +1,11 @@
 ### Scope and usage
 FollowUpObservation is optional. It is used to document the result of a follow-up procedure, as described by FSIII. Follow-ups are documented using this profile, whether they are documented by suppliers during an intervention or by authorities at planned follow-ups.
 
-Note that this profile should only be used for home care and not for nursing.
+Note that this profile is only allowed for home care and not for nursing.
 
 `Observation.subject` is mandatory and must reference the citizen (`KLGatewayCareCitizen`) included in the delivery report.
 
-`Observation.focus` is mandatory and must reference one or more evaluated conditions (`KLGatewayCareCondition`) included in the delivery report.
+`Observation.focus` is mandatory and must reference one or more evaluated home care conditions (`KLGatewayCareCondition`) included in the delivery report. Follow-up observations are only allowed to focus on home care conditions, not nursing conditions (enforced by the invariant `klgateway-focus-must-be-home-care-condition`).
 
 `Observation.code.coding` is mandatory and fixed to a specific SNOMED CT code (`712744002`) that signifies that this is an evaluation of a care plan (evaluering af indsats i bred forstand).
 

@@ -110,7 +110,7 @@ Free text information about encounters is not part of this reporting.
 - Encounters have a valid delivery mode (e.g., home visit, ambulatory visit, screen visit, or phone)
 
 ## Follow-up Observations
-Information about the outcome of a follow-up encounter. Follow-up observations are optional to report. A follow-up observation must contain the coding for the outcome (FSIII resultat af opfølgning), the time the follow-up was performed, and a reference to one or more conditions about which the observation is made.
+Information about the outcome of a follow-up encounter. Follow-up observations are optional to report and are only used for home care conditions. A follow-up observation must contain the coding for the outcome (FSIII resultat af opfølgning), the time the follow-up was performed, and a reference to one or more home care conditions about which the observation is made.
 
 All changes to the follow-up observations since the last reporting must be included in a new report, including the conditions referenced by the observations.
 
@@ -118,7 +118,8 @@ Free text information about the follow-up outcome is not part of this reporting.
 
 ### Validation
 - Follow-up observations refer to the citizen included in the report
-- Follow-up observations refer to one or more conditions included in the report
+- Follow-up observations refer to one or more home care conditions included in the report
+- Follow-up observations do not refer to nursing conditions
 - Follow-up observations have a timestamp for the observation
 - Follow-up observations have a valid follow-up code according to FSIII (Resultat af opfølgning)
 

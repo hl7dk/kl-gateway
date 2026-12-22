@@ -102,3 +102,14 @@ Description: "Planned intervention doing dialysis according to FSIII on the test
 * period.start = 2020-08-14
 * activity.detail.code.coding[level2] = $FSIII#363f2ea2-6781-497b-969d-71221c676883 "Dialyse"
 * activity.detail.status = #in-progress
+
+Instance: TidsafgraensetPlads
+InstanceOf: KLGatewayCarePlannedIntervention
+Description: "Planned intervention for a time-limited temporary stay (Tidsafgrænset plads under Ældrelovsindsats) according to FSIII on the test person"
+* status = #active
+* intent = #plan
+* subject = Reference(TestPerson)
+* period.start = 2026-01-15
+* period.end = 2026-01-29
+* activity.detail.code.coding[level2] = $FSIII#605724c6-65ed-4da3-9d08-c2b9b53cd5eb "Tidsafgrænset plads"
+* activity.detail.status = #in-progress

@@ -38,6 +38,7 @@ Description: "Structured result or outcome of a follow-up."
 * derivedFrom ..0
 * component ..0
 * obeys gateway-care-follow-up-1
+* obeys klgateway-focus-must-be-home-care-condition
 
 //Danish descriptions
 * code.coding ^short = "[DK] opfølgningskode"
@@ -52,6 +53,11 @@ Description: "A follow-up observation resource shall have status final or entere
 Severity: #error
 Expression: "status = 'final' or status = 'entered-in-error'"
 
+Invariant: klgateway-focus-must-be-home-care-condition
+Description: "A follow-up observation is only allowed to focus on home care conditions"
+Severity: #error
+Expression: "focus.all(resolve().code.coding.memberOf('http://fhir.kl.dk/gateway/ValueSet/ConditionCodesHomeCare'))"
+
 
 Instance: VaskeSigFortsaettes
 InstanceOf: KLGatewayCareFollowUpObservation
@@ -62,4 +68,14 @@ Description: "Follow-up observation documenting that focus on ability to wash hi
 * focus = Reference(PersonligPlejeLetteBegraensninger)
 * effectiveDateTime = 2020-08-14
 * valueCodeableConcept = $FSIII#9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213
+
+// Instance: DagligeAktiviteterFortsaettes
+// InstanceOf: KLGatewayCareFollowUpObservation
+// Description: "Follow-up observation documenting that focus on daily activities should be continued for the test person. Expected to produce a validation error because it focuses on a nursing condition."
+// * status = #final
+// * code = $SnomedCT#712744002
+// * subject = Reference(TestPerson)
+// * focus = Reference(ProblemerMedDagligeAktiviteter)
+// * effectiveDateTime = 2020-08-14
+// * valueCodeableConcept = $FSIII#9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213
 
