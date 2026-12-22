@@ -13,7 +13,7 @@ publisher:
 	
 dependencies:
   hl7.fhir.dk.core: 3.8.0
-  kl.dk.fhir.term: current
+  kl.dk.fhir.term: 3.0.0
 
 menu:
   Home: index.html
