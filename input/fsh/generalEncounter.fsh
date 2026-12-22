@@ -43,6 +43,8 @@ Description: "Encounter for planned and completed meetings between citizens and 
    BasedOnInterventionExtension named basedOnIntervention 0..*
 * extension[basedOnIntervention].valueReference ^type.aggregation = #bundled
 
+//* obeys klgateway-follow-up-references-condition
+
 //Danish descriptions
 * status ^short = "[DK] borgerkontaktstatus"
 * type.coding ^short = "[DK] borgerkontakttype"
@@ -52,11 +54,11 @@ Description: "Encounter for planned and completed meetings between citizens and 
 * class ^short = "[DK] borgerkontaktklasse"
 * extension[basedOnIntervention] ^short = "[DK] borgerkontaktBaseretPå"
 * reasonReference ^short = "[DK] borgerkontaktTilstand"
-
-Invariant: klgateway-follow-up-references-condition
-Description: "The severity is mandatory for home care and not allowed for nursing conditions"
-Severity: #error
-Expression: "type.coding.exists(code = '9f03dfbb-7a97-45a5-94db-d4c3501714a9') implies reasonReference.exists()"
+// This invariant should only be added if we are certain that noone uses the possibility of adding follow-up dates on interventions.
+// Invariant: klgateway-follow-up-references-condition
+// Description: "A follow-up encounter must reference at least one condition"
+// Severity: #error
+// Expression: "type.coding.exists(code = '9f03dfbb-7a97-45a5-94db-d4c3501714a9') implies reasonReference.exists()"
        
 Extension: BasedOnInterventionExtension
 Title:     "basedOnInterventionExtension"
