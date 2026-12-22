@@ -2,7 +2,7 @@ Profile: KLGatewayCareDeliveryReport
 Parent: Bundle
 Id: klgateway-care-delivery-report
 Title: "CareDeliveryReport"
-Description: "Deliver report to deliver for each citizen."
+Description: "Delivery report to deliver for each citizen."
 * identifier ..0
 * type = #collection
 * timestamp 1..1

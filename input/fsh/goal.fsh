@@ -31,8 +31,10 @@ Description: "Describes the intended or expected functional level for a conditio
 * target.measure.coding.version ..0
 * target.measure.coding.userSelected ..0
 * target.measure.text ..0
+* target.detail[x] 1..1
 * target.detail[x] only CodeableConcept
-* target.detail[x] from http://fhir.kl.dk/term/ValueSet/KLSeveritiesFSIII
+* target.detail[x] from http://fhir.kl.dk/term/ValueSet/KLSeveritiesFSIII (required)
+* target.due[x] ..0
 * statusDate ..0
 * statusReason ..0
 * expressedBy ..0
@@ -45,12 +47,14 @@ Description: "Describes the intended or expected functional level for a conditio
 * obeys klgateway-adresses-must-be-home-care-condition
 
 //Danish descriptions
+* lifecycleStatus ^short = "[DK] målstatus"
 * category ^short = "[DK] målkategori"
-* target ^short = "[DK] målSværhedsgrad"
 * description ^short = "[DK] målbeskrivelse"
 * subject ^short = "[DK] målSubjekt"
+* start[x] ^short = "[DK] målstart"
+* target.measure ^short = "[DK] målMålemetode"
+* target.detail[x] ^short = "[DK] målSværhedsgrad"
 * addresses ^short = "[DK] målrelateret"
-* target.measure ^short = "[DK] målemetode"
 
 
 Invariant: klgateway-adresses-must-be-home-care-condition

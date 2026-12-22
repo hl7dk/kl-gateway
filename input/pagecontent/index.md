@@ -47,7 +47,7 @@ Note: A potential problem is not a condition and should not be reported.
 - Nursing conditions do not have a severity code
 
 ## Goal
-Information about the goal (FSIII forventet tilstand) for each home care condition. The goal must contain the condition that the goal addresses and the expected severity as defined by FSIII. Only one goal for a home care condition must exist at a given time.
+Information about the goal (FSIII forventet tilstand) for each home care condition. The goal must contain the condition that the goal addresses, the start date, and the expected severity as defined by FSIII. Only one goal for a home care condition must exist at a given time.
 
 All changes to the goals since the last reporting must be included in a new report. However, changes typically only include entered-in-error. Other changes are considered to be new goals.
 
@@ -57,6 +57,7 @@ Free text information about the goals is not part of this reporting.
 - Goals refer to the citizen included in the report
 - A Goal addresses one home care condition included in the report
 - Goals do not address nursing conditions
+- Goals have a start date
 - The target of a goal is a valid severity code according to FSIII (Funktionsniveau - forventet tilstand)
 
 ## Planned Intervention
