@@ -44,14 +44,14 @@ Description: "Encounter for planned and completed meetings between citizens and 
 * extension[basedOnIntervention].valueReference ^type.aggregation = #bundled
 
 //Danish descriptions
-* status ^short = "[DK] kontaktstatus"
-* type.coding ^short = "[DK] kontakttype"
-* period.start ^short = "[DK] kontaktstart"
-* period.end ^short = "[DK] kontaktslut"
-* subject ^short = "[DK] kontaktsubjekt"
-* class ^short = "[DK] kontaktklasse"
-* extension[basedOnIntervention] ^short = "[DK] kontaktIndsats"
-* reasonReference ^short = "[DK] kontaktTilstand"
+* status ^short = "[DK] borgerkontaktstatus"
+* type.coding ^short = "[DK] borgerkontakttype"
+* period.start ^short = "[DK] borgerkontaktstart"
+* period.end ^short = "[DK] borgerkontaktslut"
+* subject ^short = "[DK] borgerkontaktsubjekt"
+* class ^short = "[DK] borgerkontaktklasse"
+* extension[basedOnIntervention] ^short = "[DK] borgerkontaktBaseretPå"
+* reasonReference ^short = "[DK] borgerkontaktTilstand"
 
 Invariant: klgateway-follow-up-references-condition
 Description: "The severity is mandatory for home care and not allowed for nursing conditions"
@@ -60,7 +60,7 @@ Expression: "type.coding.exists(code = '9f03dfbb-7a97-45a5-94db-d4c3501714a9') i
        
 Extension: BasedOnInterventionExtension
 Title:     "basedOnInterventionExtension"
-Description: "Extension for pointing to the intervention describing why this encounter is taking place (will be part of R5 and comming FHIR versions without needing the extension)"
+Description: "Extension for pointing to the intervention describing why this encounter is taking place (will be part of R5 and coming FHIR versions without needing the extension)"
 * value[x] 1..1
 * value[x] only Reference(klgateway-care-planned-intervention)
 * ^context.type = http://hl7.org/fhir/extension-context-type#element

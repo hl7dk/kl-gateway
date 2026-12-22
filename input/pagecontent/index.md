@@ -92,11 +92,11 @@ Free text information about completed interventions is not part of this reportin
 - Completed interventions refer to zero or more home care or nursing conditions included in the report as reasons
 
 ## General Encounters
-General encounters are used to report a planned follow-up date for conditions, which is mandatory. They are also used to report delivered interventions. The encounter references the relevant conditions and interventions.
+General encounters are used to report a planned follow-up date for conditions, which is mandatory. They are also used to report delivered interventions. The encounter references the relevant conditions or planned interventions.
 
 The type of the encounter determines whether the encounter is a follow-up or a delivery of an intervention.
 
-The encounter must contain the expected start date or the actual start time.
+The encounter must contain the expected start date or the actual start time, as well as the delivery mode (e.g., home visit, ambulatory visit, screen visit, or phone).
 
 All referenced encounters from other resources in a report must also be included.
 
@@ -106,6 +106,7 @@ Free text information about encounters is not part of this reporting.
 - Encounters refer to the citizen included in the report
 - Encounters have a start date (opfølgningsdato eller starttidspunkt)
 - Encounters have a type that states whether the encounter is a follow-up or a delivery of an intervention
+- Encounters have a valid delivery mode (e.g., home visit, ambulatory visit, screen visit, or phone)
 
 ## Follow-up Observations
 Information about the outcome of a follow-up encounter. A follow-up observation must contain the coding for the outcome (FSIII resultat af opfølgning) and a reference to one or more conditions about which the observation is made.
