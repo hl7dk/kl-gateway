@@ -4,7 +4,7 @@ Profile: KLGatewayCareFollowUpObservation
 Parent: Observation
 Id: klgateway-care-follow-up-observation
 Title: "CareFollowUpObservation"
-Description: "Structured result or outcome of a follow up."
+Description: "Structured result or outcome of a follow-up."
 * identifier ..0
 * basedOn ..0
 * partOf ..0
@@ -12,10 +12,12 @@ Description: "Structured result or outcome of a follow up."
 * status ^definition = "The status of the result value. Shall be final or entered-in-error."
 * code.coding 1..1
 * code.coding = $SnomedCT#712744002
+* subject 1..1
 * subject only Reference(klgateway-care-citizen)
 * subject ^type.aggregation = #bundled
 * focus 1..
 * focus only Reference(KLGatewayCareCondition)
+* focus ^type.aggregation = #bundled
 * encounter 0..0
 * effective[x] 1..1
 * effective[x] only dateTime
@@ -23,7 +25,7 @@ Description: "Structured result or outcome of a follow up."
 * performer ..0
 * value[x] 1..1
 * value[x] only CodeableConcept
-* value[x] from FollowUpCodesFSIII
+* value[x] from FollowUpCodesFSIII (required)
 * dataAbsentReason ..0
 * interpretation ..0
 * note ..0
@@ -58,16 +60,6 @@ Description: "Follow-up observation documenting that focus on ability to wash hi
 * code = $SnomedCT#712744002
 * subject = Reference(TestPerson)
 * focus = Reference(PersonligPlejeLetteBegraensninger)
-* effectiveDateTime = 2020-08-14
-* valueCodeableConcept = $FSIII#9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213
-
-Instance: PersonligPlejeFortsaettes
-InstanceOf: KLGatewayCareFollowUpObservation
-Description: "Follow-up observation documenting that focus on personal care should be continued for the test person"
-* status = #final
-* code = $SnomedCT#712744002
-* subject = Reference(TestPerson)
-* focus = Reference(ProblemerMedDagligeAktiviteter)
 * effectiveDateTime = 2020-08-14
 * valueCodeableConcept = $FSIII#9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213
 

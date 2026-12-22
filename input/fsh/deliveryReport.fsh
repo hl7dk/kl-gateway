@@ -61,5 +61,3 @@ Description: "Example of a delivery report for the test person"
 * entry[=].resource = NaesteOpfoelgning
 * entry[+].fullUrl = "https://test.fhir.dk/Observation/VaskeSigFortsaettes"
 * entry[=].resource = VaskeSigFortsaettes
-* entry[+].fullUrl = "https://test.fhir.dk/Observation/PersonligPlejeFortsaettes"
-* entry[=].resource = PersonligPlejeFortsaettes
