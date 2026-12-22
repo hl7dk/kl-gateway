@@ -77,11 +77,11 @@ Free text information about planned interventions is not part of this reporting.
 - Planned interventions refer to zero or more home care or nursing conditions included in the report as reasons for the intervention
 
 ## Completed Intervention
-Information about completed interventions (FSIII Indsatser) that the municipality has delivered as acute or unplanned interventions. A completed intervention represents one type of care given to the citizen. It must contain the level 2 code for the intervention, references to the conditions the intervention addresses if known, and the start time of the delivery. A completed intervention may reference an encounter, but this is optional.
+Information about completed interventions (FSIII indsatser) that the municipality has delivered as acute or unplanned interventions. A completed intervention represents one type of care given to the citizen. It must contain the level 2 code for the intervention, references to the conditions the intervention addresses if known, and the start time of the delivery. A completed intervention may reference an encounter, but this is optional.
 
 A completed intervention may be documented as a level 3 intervention. Level 3 interventions are reported using both the level 2 code and the locally defined level 3 code.
 
-All changes to the completed but not planned interventions since the last reporting must be contained in a new report.
+All changes to the completed but not planned interventions since the last reporting must be contained in a new report, including conditions referenced by the reported interventions.
 
 Free text information about completed interventions is not part of this reporting.
 

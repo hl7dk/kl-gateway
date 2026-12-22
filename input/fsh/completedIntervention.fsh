@@ -8,6 +8,7 @@ Description: "Documentation for completed interventions (activities related to o
 * instantiatesUri ..0
 * basedOn ..0
 * partOf ..0
+* status ^definition = "Shall be either completed or entered-in-error."
 * statusReason ..0
 * category ..0
 * code 1..1
@@ -47,7 +48,7 @@ Description: "Documentation for completed interventions (activities related to o
 * usedCode ..0
 
 //Danish descriptions
-* status ^short = "[DK] leveretIndsatsstatus (completed | entered-in-error)"
+* status ^short = "[DK] leveretIndsatsstatus"
 * subject ^short = "[DK] leveretIndsatsSubjekt"
 * code.coding ^short = "[DK] leveretIndsatsKode"
 * performedDateTime ^short = "[DK] leveretIndsatsStart"
